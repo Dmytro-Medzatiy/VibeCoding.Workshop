@@ -1,0 +1,1 @@
+Create a simple app with a basic counter on a single page. A large number starts at 0. Include two buttons at the bottom: a red one on the left that decrements the number, and a blue one on the right that increments the number.

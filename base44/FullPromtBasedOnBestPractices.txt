@@ -1,0 +1,80 @@
+
+
+
+Prompt 1:
+
+Act as a Senior Full-stack Developer. Create a Tic-Tac-Toe web application using React, Tailwind CSS, and Lucide icons.
+Tech Stack requirements:
+
+Frontend: React with functional components and Hooks.
+
+Styling: Tailwind CSS (modern, clean UI with a dark/light mode toggle).
+
+Icons: Lucide-react.
+
+Routing: React Router for navigation.
+
+Structure:
+
+Setup a basic layout with a Navigation bar (Logo, User info, Logout button).
+
+Create three main views:
+
+Auth Page: Login/Register forms with client-side validation.
+
+Leaderboard Page: A table showing User, Wins, Losses, Draws, Total Games, and Win Rate (Wins/Total).
+
+Game Page: A 3x3 grid for Tic-Tac-Toe with a "Back to Leaderboard" button.
+
+Use mock data for the leaderboard for now. Ensure the UI is responsive and professional.
+
+Phase 2: The Logic & Data Model (The "Engine")
+Тепер ми додаємо "мізки" нашому додатку — логіку гри та імітацію бази даних.
+
+Prompt 2:
+
+Now, let's implement the core logic and data handling:
+
+Data Model:
+Define a local storage-based "database" for users. Each user object should have: id, username, passwordHash, wins, losses, draws.
+
+Authentication Logic:
+
+Implement registration: check if the username already exists in local storage.
+
+Implement login: validate credentials and save the current user to an AuthContext.
+
+Protect "Game" and "Leaderboard" routes — only accessible if logged in.
+
+Game Logic:
+
+Implement a functional Tic-Tac-Toe engine (detect wins, draws, and turns).
+
+When a game ends, automatically update the current user's stats in the local storage database.
+
+Update the Leaderboard dynamically based on the stored data.
+
+Sorting: The Leaderboard should be sorted by Win Rate descending.
+
+Phase 3: Polish & Refinement (The "Vibe" Tuning)
+Фінальні штрихи, щоб додаток виглядав і відчувався як готовий продукт.
+
+Prompt 3:
+
+Let's polish the experience:
+
+Visuals:
+
+Add animations using framer-motion for the Tic-Tac-Toe marks (X and O) appearing.
+
+Highlight the winning combination on the grid with a green glow.
+
+Use "Shadcn/UI" style components for the Leaderboard table and Auth inputs.
+
+User Experience:
+
+Add a "Play Again" button after the game ends without leaving the page.
+
+Show a "Welcome, [Username]" message on the Leaderboard.
+
+Add basic error toasts if login fails or the username is taken.

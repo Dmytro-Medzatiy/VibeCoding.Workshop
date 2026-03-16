@@ -1,0 +1,59 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 60px;
+}
+
+.counter-display {
+  font-size: 120px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.button-container {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  width: 80px;
+  height: 80px;
+  font-size: 48px;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.decrement-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.decrement-btn:hover {
+  background-color: #dc2626;
+}
+
+.increment-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.increment-btn:hover {
+  background-color: #2563eb;
+}
